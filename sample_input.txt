@@ -1,0 +1,14 @@
+Hello team,
+
+Please contact our support team at support@example.com.
+For sales, write to sales.team@company.org or contact Alex at alex_2026@gmail.com.
+
+Duplicate examples:
+support@example.com
+SALES.TEAM@company.org
+
+Other contacts:
+info@python.org
+hello-world@sample.net
+
+Thank you!
